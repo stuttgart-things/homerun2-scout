@@ -19,6 +19,7 @@ jobs:
     uses: stuttgart-things/github-workflow-templates/.github/workflows/call-ko-build.yaml@15bb803fd72658fda50120f8a566d5594061e6ee # v1.2.0
     with:
       runs-on: ubuntu-latest
+      go-version: "1.26.12"
       registry: ghcr.io
       # The head of the pull request, not the merge commit GitHub checks out
       # by default. The image is tagged `pr-<n>-<head sha>`, the string the
@@ -33,4 +34,5 @@ jobs:
     uses: stuttgart-things/github-workflow-templates/.github/workflows/call-ko-build.yaml@15bb803fd72658fda50120f8a566d5594061e6ee # v1.2.0
     with:
       runs-on: ubuntu-latest
+      go-version: "1.26.12"
     secrets: inherit # pragma: allowlist secret
