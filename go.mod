@@ -1,6 +1,6 @@
 module github.com/stuttgart-things/homerun2-scout
 
-go 1.26.0
+go 1.26.12
 
 require (
 	charm.land/lipgloss/v2 v2.0.6
