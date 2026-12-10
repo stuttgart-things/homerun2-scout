@@ -1,3 +1,10 @@
+## [0.13.1](https://github.com/stuttgart-things/homerun2-scout/compare/v0.13.0...v0.13.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** bump Go to 1.26.12 for stdlib CVEs ([#98](https://github.com/stuttgart-things/homerun2-scout/issues/98)) ([808ef9d](https://github.com/stuttgart-things/homerun2-scout/commit/808ef9de4efaee9a1fc344f124cb995dde831dc9))
+
 # [0.13.0](https://github.com/stuttgart-things/homerun2-scout/compare/v0.12.0...v0.13.0) (2026-11-14)
 
 
