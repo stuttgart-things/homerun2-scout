@@ -45,7 +45,7 @@ spec:
 The `ScoutProfile` CRD is included in the rendered KCL manifests and applied alongside the deployment:
 
 ```bash
-dagger call -m github.com/stuttgart-things/dagger/kcl@v0.82.0 run \
+dagger call -m github.com/stuttgart-things/dagger/kcl@v1.1.0 run \
   --source kcl \
   --parameters-file tests/kcl-movie-scripts-profile.yaml \
   export --path /tmp/rendered-homerun2-scout.yaml

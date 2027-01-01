@@ -8,13 +8,13 @@ KCL-based Kubernetes manifests for homerun2-scout. Renders Namespace, ServiceAcc
 
 ```bash
 # render with a profile file
-dagger call -m github.com/stuttgart-things/dagger/kcl@v0.82.0 run \
+dagger call -m github.com/stuttgart-things/dagger/kcl@v1.1.0 run \
   --source kcl \
   --parameters-file tests/kcl-movie-scripts-profile.yaml \
   export --path /tmp/rendered-homerun2-scout.yaml
 
 # render with inline parameters
-dagger call -m github.com/stuttgart-things/dagger/kcl@v0.82.0 run \
+dagger call -m github.com/stuttgart-things/dagger/kcl@v1.1.0 run \
   --source kcl \
   --parameters 'config.image=ghcr.io/stuttgart-things/homerun2-scout:v0.1.0,config.namespace=homerun2' \
   export --path /tmp/rendered-homerun2-scout.yaml
@@ -38,7 +38,7 @@ task render-manifests-quick
 
 ```bash
 # render + apply
-dagger call -m github.com/stuttgart-things/dagger/kcl@v0.82.0 run \
+dagger call -m github.com/stuttgart-things/dagger/kcl@v1.1.0 run \
   --source kcl \
   --parameters-file tests/kcl-movie-scripts-profile.yaml \
   export --path /tmp/rendered-homerun2-scout.yaml

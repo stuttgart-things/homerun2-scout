@@ -10,7 +10,7 @@ homerun2-scout — Go microservice that periodically analyzes messages indexed i
 - **HTTP**: stdlib `net/http` (no framework)
 - **Data**: RediSearch `FT.AGGREGATE` queries via `go-redis/v9`
 - **Build**: ko (`.ko.yaml`), no Dockerfile
-- **CI**: Dagger modules (`dagger/main.go`), Taskfile
+- **CI**: Dagger modules (`.dagger/homerun2-scout/main.go`), Taskfile
 - **Deploy**: KCL manifests (`kcl/`), Kustomize, Kubernetes
 - **Infra**: GitHub Actions, semantic-release, renovate
 
@@ -46,7 +46,7 @@ homerun2-scout — Go microservice that periodically analyzes messages indexed i
 - `internal/middleware/` — auth middleware
 - `internal/config/` — env-based config loading
 - `internal/models/` — analytics response structs
-- `dagger/main.go` — CI functions (Lint, Build, BuildImage, ScanImage, BuildAndTestBinary)
+- `.dagger/homerun2-scout/main.go` — CI functions (Lint, Build, BuildImage, ScanImage, BuildAndTestBinary)
 - `kcl/` — Kubernetes manifests
 - `Taskfile.yaml` — task runner for build/test/deploy/release
 
