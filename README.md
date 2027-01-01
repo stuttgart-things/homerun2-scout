@@ -246,7 +246,7 @@ internal/
   profile/                 # ScoutProfile CRD loader and merge logic
   retention/               # Periodic cleanup of expired JSON docs + Redis Stream trimming
 kcl/                       # Kubernetes manifests (modular KCL)
-dagger/                    # CI functions (Lint, Build, Test, Scan)
+.dagger/homerun2-scout/   # CI functions (Lint, Build, Test, Scan)
 tests/                     # Deploy profiles and sample CRs
 .ko.yaml                   # ko build configuration
 Taskfile.yaml              # Task runner
